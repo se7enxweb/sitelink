@@ -227,3 +227,5 @@ LinkTypeList\[internal\]=internal\_link
 SelfLinking \[ disabled | **enabled** \]
 
 Prevent an input of this class from linking to itself (currently the operator will return an empty string)
+
+**Official status:** Officially Approved for Exponential 6.

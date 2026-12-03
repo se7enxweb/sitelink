@@ -1,0 +1,38 @@
+{
+    "name": "se7enxweb/sitelink",
+    "description": "a simple template operator solution for multi site content detection and linking. well tested. replaces ezurl in multisite settings.",
+    "type": "exponential-extension",
+    "keywords": [
+        "exponential",
+        "exponential-extension",
+        "ezpublish-legacy"
+    ],
+    "homepage": "https://github.com/se7enxweb/sitelink",
+    "authors": [
+        {
+            "name": "ezpublishlegacy",
+            "homepage": "https://github.com/ezpublishlegacy",
+            "role": "Original author"
+        },
+        {
+            "name": "7x",
+            "homepage": "https://se7enx.com",
+            "email": "info@se7enx.com",
+            "role": "Maintainer"
+        }
+    ],
+    "support": {
+        "issues": "https://github.com/se7enxweb/sitelink/issues",
+        "source": "https://github.com/se7enxweb/sitelink"
+    },
+    "require": {
+        "php": ">=8.0",
+        "se7enxweb/exponential-legacy-installer": "^2.2.6"
+    },
+    "extra": {
+        "exponential": { "status": "approved" },
+        "installer-name": "sitelink",
+        "exponential-extension-name": "sitelink",
+        "ezpublish-legacy-extension-name": "sitelink"
+    }
+}
