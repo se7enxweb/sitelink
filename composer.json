@@ -30,7 +30,7 @@
         "se7enxweb/exponential-legacy-installer": "^2.2.6"
     },
     "extra": {
-        "exponential": { "status": "approved" },
+        "exponential": { "status": "deprecated", "replaced-by": "kernel" },
         "installer-name": "sitelink",
         "exponential-extension-name": "sitelink",
         "ezpublish-legacy-extension-name": "sitelink"
